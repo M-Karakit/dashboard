@@ -1,0 +1,51 @@
+.input {
+    border-color: #E5E5E5 !important;
+    padding: 15px 15.3px 14px !important;
+}
+
+.margin {
+    margin-bottom: 20px !important;
+}
+
+.button {
+    font-size: 14px !important;
+    margin-top: 10px !important;
+    background-color: #FEAF00;
+    border-radius: 4px !important;
+    line-height: 100% !important;
+    padding: 14px 0 13px !important;
+}
+
+.button:hover {
+    background-color: #F8D442 !important;
+    border-color: #F8D442 !important;
+}
+
+
+.button:active,
+.button:focus {
+    background-color: #FEAF00 !important;
+    border-color: #FEAF00 !important;
+}
+
+.lable {
+    font-size: 14px !important;
+    color: #6C6C6C !important;
+    margin-bottom: 10px !important;
+    line-height: 100% !important;
+}
+
+.input::placeholder {
+    font-size: 12px !important;
+    color: #CDCDCD !important;
+}
+
+.fileInput {
+    display: none !important;
+}
+
+.fileIcon {
+    background-color: #F8F8FF !important;
+    padding: 32px 30px !important;
+    border: 1px dashed #384EB74D!important;
+}

@@ -1,0 +1,47 @@
+.productCard {
+    width: 208px !important;
+    height: 208px !important;
+    box-shadow: 8px 8px 4px #00000040 !important;
+}
+
+.imageContainer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #F2EAE1B2;
+}
+
+.productName {
+    font-size: 30px !important;
+    margin-bottom: 32px !important;
+    color: #000000;
+}
+
+.editBtn, .deleteBtn {
+    width: 81px !important;
+    font-size: 14px !important;
+    border-radius: 4px !important;
+}
+
+.editBtn {
+    background-color: #FEAF00 !important;
+}
+
+.deleteBtn {
+    background-color: #FE0000 !important;
+}

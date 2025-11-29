@@ -1,0 +1,53 @@
+.padding {
+    padding: 42px 30.6px !important;
+}
+
+.backGround {
+    background-color: #FFFFFF !important;
+}
+
+.radius20 {
+    border-radius: 20px !important;
+}
+
+.width {
+    width: 476px !important;
+}
+
+.logo {
+    margin-bottom: 43px;
+}
+
+.title {
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    margin-bottom: 9px !important;
+}
+
+.subtitle {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #6C6C6C !important;
+    margin-bottom: 50px !important;
+    line-height: 100% !important;
+}
+
+.footer {
+    margin-top: 27px !important;
+}
+
+.footerText {
+    font-size: 14px !important;
+    color: #6C6C6C !important;
+    line-height: 100% !important;
+    font-weight: 400 !important;
+}
+
+.footerLink {
+    color: #FEAF00 !important;
+    line-height: 100% !important;
+}
+
+.shadow {
+    box-shadow: 2px 5px 10px #0000001A !important;
+}
